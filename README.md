@@ -11,7 +11,7 @@ Mekanizma WM'de, politika config'de ve CLI'da: `qwm` arka planda çalışan ince
 bir tiling motorudur, tüm kontrol `qwmctl` adlı ayrı bir CLI ile (bspwm'deki
 `bspc` gibi) Unix socket üzerinden yapılır. Klavye kısayolları da bspwm'in
 kendi felsefesine uyarak `sxhkd`'ye bırakılmıştır — qwm `[[keybind]]`
-listesinden otomatik bir `sxhkdrc` üretir, tuşları kendisi gripli-emez.
+listesinden otomatik bir `sxhkdrc` üretir, tuşları kendisi gripli-emez. 
 
 > ⚠️ **Durum:** Aktif geliştirme aşamasında. Çekirdek tiling,
 > multi-monitor, config/hot-reload, IPC/`qwmctl`, floating rules,
